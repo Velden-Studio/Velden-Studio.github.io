@@ -1,5 +1,5 @@
-  const contactForm = document.getElementById('contactForm');
-  const formSuccess = document.getElementById('formSuccess');
+const contactForm = document.getElementById('contactForm');
+const formSuccess = document.getElementById('formSuccess');
 
   contactForm.addEventListener('submit', async function(event) {
     event.preventDefault(); // Prevents the page from redirecting
@@ -26,8 +26,7 @@
       alert("There was an error connecting to the server.");
     }
   });
-</script>
-<script>
+
 // Custom cursor
 const cur = document.getElementById('cur');
 const ring = document.getElementById('cur-ring');
